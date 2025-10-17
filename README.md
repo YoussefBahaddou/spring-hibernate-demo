@@ -81,7 +81,9 @@ This configures the MySQL database connection, Hibernate dialect, DDL auto-updat
 All expected outcomes were met. The project demonstrates successful integration of Spring and Hibernate for basic CRUD operations.
 
 ## Database Screenshot
-[Insert screenshot of MySQL database here, showing the Product table and inserted record.]
+
+![Screenshot 2025-10-17 202231](https://github.com/user-attachments/assets/8e28f7e4-8fe1-432b-80d7-c2fd4271a88e)
+
 
 ## How to Run
 1. Ensure MySQL is running locally with a database named `testdb`.
